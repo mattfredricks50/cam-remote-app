@@ -23,6 +23,12 @@ The camera also works on its own, without a watch. The watch app is separate and
 
 To update, install the newer version over the old one.
 
+## Beta testers wanted
+
+Cam Remote is coming to Google Play, and Google requires at least 12 people to test it for 14 days in a row first. You need an Android 10 or newer phone and a Google account. A Garmin watch helps, but isn't required.
+
+**[Ask to join the beta](https://github.com/mattfredricks50/cam-remote-app/issues/new?title=Beta%20tester&body=Phone%20model%3A%0AAndroid%20version%3A%0AGarmin%20watch%20%28if%20any%29%3A%0A%0APlease%20don%27t%20post%20your%20email%20address%20here.%20This%20page%20is%20public.)** with your phone and watch models. You need a free GitHub account. Issues are public, so please don't post your email address. I'll reply with how to join.
+
 ## Use it with a watch
 
 1. Open Cam Remote on the phone and keep it on screen.
