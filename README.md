@@ -47,7 +47,7 @@ Still stuck? Email [contact@matthewfredricks.com](mailto:contact@matthewfredrick
 
 ## Privacy
 
-Cam Remote has no accounts, ads or tracking, and doesn't upload your photos or videos. Preview pictures go from the app to your watch through Garmin Connect.
+Cam Remote has no accounts, ads or tracking, and doesn't upload your photos or videos. Preview pictures go from the app to your watch through Garmin Connect. See the full [privacy policy](PRIVACY.md).
 
 ## License
 
