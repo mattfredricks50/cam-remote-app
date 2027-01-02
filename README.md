@@ -12,7 +12,7 @@ The camera also works on its own, without a watch. The watch app is separate and
 
 ## You need
 
-- A phone with Android 10 or newer. There is no iPhone version at this time.
+- A phone with Android 10 or newer. There is no finished iPhone version, only a [very early test](#iphone-very-early-test).
 - To use a watch: the Garmin Connect app, paired with a supported Garmin watch, and the Cam Remote watch app.
 
 ## Install
@@ -28,6 +28,10 @@ To update, install the newer version over the old one.
 Cam Remote is coming to Google Play, and Google requires at least 12 people to test it for 14 days in a row first. You need an Android 10 or newer phone and a Google account. A Garmin watch helps, but isn't required.
 
 **To join, email [contact@matthewfredricks.com](mailto:contact@matthewfredricks.com?subject=Cam%20Remote%20beta)** with your phone and watch models. Please use the Google account you use for the Play Store, or include its address, so I can add you.
+
+## iPhone: very early test
+
+There is a [small test app for iPhone](https://github.com/mattfredricks50/cam-remote-app/releases/tag/ios-test-0.1), to find out if the live preview can work there. It hasn't been tried on a real iPhone with a watch yet, and may not work at all. You need a computer to install it. The steps are on its download page.
 
 ## Use it with a watch
 
