@@ -28,7 +28,7 @@ To update, install the newer version over the old one. New versions appear under
 
 ## Install on iPhone (very early test)
 
-**This is a test, not a finished app.** It hasn't been tried on a real iPhone with a watch yet, and may not work at all. It can only show the camera, take photos and zoom. Its job is to find out if the live preview can work on iPhone.
+**This is a test, not a finished app.** It may not work yet. It can only show the camera, take photos and zoom. Its job is to find out if the live preview can work on iPhone.
 
 You need iOS 16 or newer, a Windows PC or Mac, and a free Apple ID.
 
